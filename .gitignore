@@ -1,0 +1,14 @@
+.vs/
+**/obj/
+
+**/bin/*
+!**/bin/Debug/
+**/bin/Debug/*
+!**/bin/Debug/Images/
+!**/bin/Debug/Images/**
+!**/bin/Debug/properties.txt
+
+*.user
+*.suo
+*.pdb
+*.exe
