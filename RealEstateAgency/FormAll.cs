@@ -1,0 +1,126 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace RealEstateAgency
+{
+    public partial class FormAll : Form
+    {
+        public FormAll()
+        {
+            InitializeComponent();
+            ShowProperties();
+        }
+        private void ShowProperties()
+        {
+            dataGridView1.DataSource = null;
+            dataGridView1.DataSource = PropertyData.Properties;
+
+            dataGridView1.ReadOnly = true;
+            dataGridView1.AllowUserToAddRows = false;
+            dataGridView1.AllowUserToDeleteRows = false;
+            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dataGridView1.MultiSelect = false;
+            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridView1.RowHeadersVisible = false;
+
+            if (dataGridView1.Columns.Count > 0)
+            {
+                dataGridView1.Columns["ReferenceNumber"].HeaderText = "Референтен номер";
+                dataGridView1.Columns["District"].HeaderText = "Квартал";
+                dataGridView1.Columns["Street"].HeaderText = "Улица";
+                dataGridView1.Columns["Area"].HeaderText = "Площ";
+                dataGridView1.Columns["Price"].HeaderText = "Цена";
+                dataGridView1.Columns["Rooms"].HeaderText = "Брой стаи";
+                dataGridView1.Columns["Status"].HeaderText = "Статус";
+                dataGridView1.Columns["PricePerSquareMeter"].HeaderText = "Цена на кв. м";
+
+                dataGridView1.Columns["Area"].DefaultCellStyle.Format = "0.00";
+                dataGridView1.Columns["Price"].DefaultCellStyle.Format = "0.00";
+                dataGridView1.Columns["PricePerSquareMeter"].DefaultCellStyle.Format = "0.00";
+
+                if (dataGridView1.Columns["ImagePaths"] != null)
+                {
+                    dataGridView1.Columns["ImagePaths"].Visible = false;
+                }
+            }
+        }
+
+        private void FormAll_Load(object sender, EventArgs e)
+        {
+            ShowProperties();
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            FormStart form = new FormStart();
+            form.Show();
+            this.Hide();
+        }
+
+        private void button11_Click(object sender, EventArgs e)
+        {
+            FormAdd form = new FormAdd();
+            form.Show();
+            this.Hide();
+        }
+
+        private void button14_Click(object sender, EventArgs e)
+        {
+            FormSearch form = new FormSearch();
+            form.Show();
+            this.Hide();
+        }
+
+        private void button12_Click(object sender, EventArgs e)
+        {
+            FormLowest form = new FormLowest();
+            form.Show();
+            this.Hide();
+        }
+
+        private void button8_Click(object sender, EventArgs e)
+        {
+            FormSort form = new FormSort();
+            form.Show();
+            this.Hide();
+        }
+
+        private void button9_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void dataGridView1_CellContentDoubleClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0)
+            {
+                return;
+            }
+
+            Property selectedProperty =
+                dataGridView1.Rows[e.RowIndex].DataBoundItem as Property;
+
+            if (selectedProperty == null)
+            {
+                return;
+            }
+
+            FormPropertyDetails form =
+                new FormPropertyDetails(selectedProperty);
+
+            form.ShowDialog();
+        }
+    }
+}
