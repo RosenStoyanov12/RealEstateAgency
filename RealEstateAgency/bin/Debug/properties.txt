@@ -1,0 +1,15 @@
+JK56LM;Център;Сливница;60.00;92000;2;В продажба;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+KL12MN;Чайка;Д-р Пискюлиев;65.00;61000;2;В продажба;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+WX12YZ;Чайка;Генерал Колев;72.00;68000;2;Запазен;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+CC56DD;Младост;Мир;78.00;70000;2;В продажба;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+EF34GH;Младост;Васил Левски;85.00;75000;3;Запазен;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+TU56VW;Младост;Поп Димитър;88.00;79000;3;Запазен;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+EE78FF;Левски;Студентска;90.00;85000;3;В продажба;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+NP78QR;Левски;Дубровник;95.50;98000;3;Продаден;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+BC90DE;Гръцки;Сан Стефано;98.00;112000;3;Продаден;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+XY78ZA;Левски;Брегалница;105.00;118000;4;В продажба;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+AA34BB;Център;Княз Борис I;110.00;155000;4;Продаден;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+AB12CD;Чайка;Пейо Яворов;123.50;100000;4;В продажба;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+GG90HH;Гръцки;Цар Освободител;130.00;145000;4;Запазен;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+ST90UV;Гръцки;Преслав;140.00;160000;5;В продажба;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
+OP34RS;Център;Шипка;150.00;210000;5;Продаден;Images\Image_1.jpg|Images\Image_3.jpg|Images\Image_4.jpg|Images\Image_5.jpg|Images\Image_6.jpg|Images\Image_7.jpg
